@@ -1,0 +1,51 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Inter:wght@300;400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-pink-soft: #fff0f3;
+  --color-pink-accent: #f8bbd0;
+  --color-grey-light: #f3f4f6;
+  --color-grey-muted: #e5e7eb;
+  --color-text-main: #111827;
+  --color-text-muted: #4b5563;
+  --font-outfit: 'Outfit', sans-serif;
+  --font-inter: 'Inter', sans-serif;
+}
+
+:root {
+  --background: #ffffff;
+  --foreground: var(--color-text-main);
+  --accent-pink: var(--color-pink-accent);
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-inter);
+  overflow-x: hidden;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-outfit);
+}
+
+.glass {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.5);
+}
+
+.pink-glow {
+  box-shadow: 0 10px 40px rgba(248, 187, 208, 0.3);
+}
+
+.gentle-transition {
+  transition: all 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.text-gradient {
+  background: linear-gradient(135deg, var(--color-text-main) 0%, var(--color-pink-accent) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
